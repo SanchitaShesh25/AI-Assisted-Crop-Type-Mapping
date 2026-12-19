@@ -5,4 +5,5 @@ numpy
 scikit-learn 
 xgboost
 matplotlib
-rasterio or geopandas
+rasterio 
+geopandas
